@@ -1,6 +1,5 @@
 # Customer_Churn_Analysis.md
 Customer Churn Analysis using Python, SQL, MySQL, and Power BI to identify churn patterns and customer retention insights.
-Customer Churn Analysis | End-to-End Data Analytics Project
 Project Overview
 This project analyzes customer churn using a sample dataset of 500 customer records. It explores how customer tenure, contract type, payment method, monthly charges, support tickets, late payments, and risk segments relate to churn.
 
